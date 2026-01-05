@@ -1,0 +1,20 @@
+/* React DatePicker custom styles */
+
+.custom-calendar {
+  background: white !important;
+  color: black !important;
+}
+
+.custom-calendar
+.react-datepicker__day--selected,
+.custom-calendar
+.react-datepicker__day--keyboard-selected {
+  background-color: #4A44F2 !important;
+  color: white !important;
+  border-radius: 8px !important;
+}
+
+.custom-calendar .react-datepicker__header {
+  background: white !important;
+  border-bottom: none !important;
+}
